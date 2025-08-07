@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Title of the document</title>
+    <style>
+
+        table.border {
+            border-collapse: collapse;
+        }
+
+            table.border th {
+                padding: 5px;
+                border: 1px solid black;
+            }
+
+            table.border td {
+                padding: 5px;
+                border: 1px solid black;
+            }
+
+        .footer {
+            position: fixed;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            background-color: red;
+            color: white;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+
+    <table style="width:100%">
+        <tr>
+            <td style="width: 35%" align="center">
+            </td>
+            <td style="width: 65%">
+                <table>
+                    <tr>
+                        <td><b>ANALÍTIQUES FÍSICO/QUÍMIQUES</b></td>
+                        <td align="center">@ELEPLANT</td>
+                    </tr>
+                </table>
+                <table class="border" style="width:100%">
+                    <tr><td colspan="2"><i>Analisis:</i> @ANA</td></tr>
+                    <tr><td colspan="2"><i>Metode analític:</i> @MET</td></tr>
+                    <tr><td colspan="2"><i>Client:</i> @CLIENT</td></tr>
+                    <!--<tr><td colspan="2"><i>Empresa:</i> @EMPR</td></tr>-->
+                    <tr>
+                        <td><i>Referència:</i> @REF</td>
+                        <td><i>Data:</i> @FECHA</td>
+                    </tr>
+                    <tr><td colspan="2"><i>Domicili:</i> @DOMI</td></tr>
+                    <tr><td colspan="2"><i>Població:</i> @POBL</td></tr>
+                    <tr><td colspan="2"><i>Tel.</i> @TEL</td></tr>
+                    <!--<tr><td colspan="2"><i>Persona de contacte:</i> @CONT</td></tr>-->
+                </table>
+            </td>
+        </tr>
+
+        <tr><td colspan="2" height="20"></td></tr>
+        <tr>
+            <td colspan="2">
+                <table>
+                    <tr>
+                        <td>Núm. de registre de laboratori: <b>LSAA-313-13</b></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+
+            <td colspan="2">
+                <table class="border" style="width:100%;">
+                    <thead>
+                        <tr style="background-color:#D8D8D8">
+                            <th width="40%">Paràmetres</th>
+                            <th width="20%">Unitats</th>
+                            <th width="20%">Valors</th>
+                            <!--<th>Arqueta</th>
+    <th>Acometida</th>
+    <th>Caldera</th>
+    <th>Torre</th>-->
+                            <!--@COLUMNAS-->
+                            <th width="10%">L. Inf</th>
+                            <th width="10%">L. Sup</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @FILAS
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+        <tr><td colspan="2" height="20"></td></tr>
+
+        <tr>
+            <td colspan="2">
+                <table class="border" style="width:100%">
+                    <tr>
+                        <td height="150" width="60" style="vertical-align: top">Comentaris <p>@Coment</p></td>
+                        <td height="150" width="20" style="vertical-align: top" align="center"> Firma<br /><img src="@Image" width="150" height="100"/> </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr><td colspan="2" height="20"></td></tr>
+
+        <tr>
+            <td colspan="2" style="font-size: 14px">
+                J Negre C, SL està inscrita en el "Registre d'Establiments i Serveis Plaguicides" Núm registre 5004CAT-LgB
+            </td>
+        </tr>
+
+
+    </table>
+
+
+    <!--<div class="row">
+        <div class="column" style="width: 30%">
+            @IMAGELKHDFKJLDÑASHFJÑLADSHGJÑLADHSLÑDHSFLKÑADHSKLDÑSHFDKLÑASHFLAKDSÑHFÑLAKDSHFKÑLAHDSKFLÑDASHFÑLHDSAFFHDAKÑLDSHFLA
+        </div>
+
+        <div class="column" style="width: 70%">
+
+            <b style="width: 100% !important;">ANALÍTIQUES FÍSICO/QUÍMIQUES</b> número
+            <table style="table-layout: fixed; width: 100%">
+                <tr><td colspan="2">Client</td></tr>
+                <tr><td colspan="2">Empresa</td></tr>
+                <tr>
+                    <td>Referència</td>
+                    <td>Data</td>
+                </tr>
+                <tr><td colspan="2">Domicili</td></tr>
+                <tr><td colspan="2">Població</td></tr>
+                <tr><td colspan="2">Tel.</td></tr>
+                <tr><td colspan="2">Persona de contacte</td></tr>
+            </table>
+
+        </div>
+
+
+    </div>-->
+
+
+
+</body>
+</html>
